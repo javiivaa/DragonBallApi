@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personajes de Dragon Ball Z</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Bangers&display=swap" rel="stylesheet">
+       <script src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <i class="fas fa-dragon dragon-icon"></i>
+                <h1>Personajes de Dragon Ball Z</h1>
+                <p class="subtitle">Explora todos los personajes y sus poderes. ¡Haz clic para ver los detalles!</p>
+            </div>
+            <div class="api-info">
+                <span><i class="fas fa-database"></i> Usando la API oficial de Dragon Ball</span>
+            </div>
+        </header>
+
+        <main>
+            <!-- Sección del grid de personajes -->
+            <section class="grid-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-users"></i> Todos los Personajes</h2>
+                    <div class="counter" id="contador-personajes">Cargando...</div>
+                </div>
+                
+                <div id="grid-personajes" class="grid-container">
+                    <!-- Los personajes se cargarán aquí -->
+                </div>
+                
+                <div id="loading" class="loading">
+                    <div class="spinner"></div>
+                    <p>Cargando personajes...</p>
+                </div>
+                
+                <div class="load-more-container">
+                    <button id="btn-cargar-mas" class="btn-cargar-mas">
+                        <i class="fas fa-plus-circle"></i> Cargar más personajes
+                    </button>
+                    <div id="cargando-mas" class="cargando-mas" style="display: none;">
+                        <div class="spinner-small"></div> Cargando...
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de detalle del personaje -->
+            <section id="detalle-section" class="detail-section" style="display: none;">
+                <div class="section-header">
+                    <h2><i class="fas fa-user-circle"></i> Detalles del Personaje</h2>
+                </div>
+                
+                <div id="detalle-personaje" class="character-detail">
+                    <!-- Los detalles se cargarán aquí -->
+                </div>
+                
+                <div class="detail-actions">
+                    <button id="btn-volver" class="btn-volver">
+                        <i class="fas fa-arrow-left"></i> Volver a la lista
+                    </button>
+                    <button id="btn-refresh" class="btn-refresh" onclick="window.location.reload()">
+                        <i class="fas fa-redo"></i> Recargar página
+                    </button>
+                </div>
+            </section>
+
+            <!-- Mensaje de error general -->
+            <div id="error-message" class="error-message" style="display: none;">
+                <i class="fas fa-exclamation-triangle"></i>
+                <h3>Error al cargar los datos</h3>
+                <p>No se pudieron cargar los personajes. Por favor, inténtalo de nuevo más tarde.</p>
+                <button onclick="window.location.reload()" class="btn-volver">
+                    <i class="fas fa-sync-alt"></i> Reintentar
+                </button>
+            </div>
+
+            <!-- Información sobre la API -->
+            <footer class="api-footer">
+                <p><i class="fas fa-code"></i> Desarrollado usando la API de Dragon Ball Z</p>
+                <p><i class="fas fa-external-link-alt"></i> API: <a href="https://web.dragonball-api.com" target="_blank">web.dragonball-api.com</a></p>
+                <p><i class="fas fa-info-circle"></i> Algunos personajes pueden no tener imagen disponible</p>
+            </footer>
+        </main>
+    </div>
+
+ 
+</body>
+</html>
